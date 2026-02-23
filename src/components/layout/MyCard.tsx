@@ -1,6 +1,6 @@
 import './Card.css'
 
-function Card(props: {
+function MyCard(props: {
     color?: string , titulo: string, children: React.ReactNode 
 }) {
 
@@ -9,7 +9,7 @@ function Card(props: {
         borderColor: props.color || '#F00',
     }
     
-    return <div className="card" style={cardStyle}>
+    return <div className="myCard" style={cardStyle}>
         <div className="title">
             {props.titulo}
         </div>
@@ -20,4 +20,4 @@ function Card(props: {
     </div>
 }
 
-export default Card
+export default MyCard

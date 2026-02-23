@@ -1,4 +1,4 @@
-.card {
+.myCard {
     border: 3px solid;
     border-radius: 10px;
     overflow: hidden;
@@ -9,13 +9,13 @@
     min-width: 500px;
 }
 
-.card .title {
+.myCard .title {
     padding: 5px 0px;
     display: flex;
     justify-content: center;
 }
 
-.card .content {
+.myCard .content {
     flex-grow: 1;
     background-color: #fff;
     color: #000;
